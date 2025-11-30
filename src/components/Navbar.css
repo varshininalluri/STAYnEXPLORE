@@ -1,0 +1,185 @@
+/* src/components/Navbar.css */
+
+/* header basics */
+.site-header {
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* inner container centers and limits width */
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 20px;
+  box-sizing: border-box;
+}
+
+/* brand on left */
+.brand h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.6px;
+  font-weight: 800;
+  color: #0b1320;
+}
+
+/* nav centered - will shrink on small screens */
+.main-nav {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+.main-nav li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-direction: column;
+  color: #222;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+  min-width: 86px;
+}
+
+/* emoji/icon above text */
+.nav-emoji {
+  display: block;
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* Right side auth area */
+.auth-area {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 210px;
+}
+
+/* greeting */
+.greeting {
+  color: #111;
+  margin-right: 8px;
+  font-weight: 600;
+}
+
+/* buttons */
+.btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: none;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:active { transform: translateY(1px); }
+
+.btn.login {
+  background: #1e90ff;
+  color: white;
+}
+.btn.signup {
+  background: #ff8a00;
+  color: white;
+}
+.btn.logout {
+  background: #ff3b30;
+  color: white;
+}
+
+/* RESPONSIVE: collapse nav items on small screens */
+@media (max-width: 920px) {
+  .main-nav {
+    display: none; /* hide center nav on small screens */
+  }
+  .header-inner {
+    padding: 12px 14px;
+  }
+  .brand h1 { font-size: 22px; }
+}
+
+/* make sure header contents don't overflow */
+.site-header * {
+  box-sizing: border-box;
+}
+.navbar {
+  width: 100%;
+  height: 75px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  cursor: pointer;
+  font-size: 16px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.25s;
+}
+
+.nav-item:hover {
+  background: #f2f6ff;
+}
+
+.active {
+  background: #007bff;
+  color: white;
+  font-weight: 600;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logout-btn {
+  background: #ff3c3c;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.back-btn {
+  margin: 20px;
+  padding: 10px 22px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
